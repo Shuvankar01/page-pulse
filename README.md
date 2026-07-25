@@ -322,19 +322,18 @@ React with Vite was chosen to create a fast, responsive, and maintainable fronte
 
 # 📸 Screenshots
 
-Add screenshots before submission if available.
 
-Example:
+### Home Page
 
-```
-screenshots/
+![Home](screenshots/home.png)
 
-home.png
+### Audit Results
 
-audit-result.png
+![Results](screenshots/audit-result.png)
 
-Recent-Audits.png
-```
+### Recent-Audits
+
+![History](screenshots/Recent-Audits.png)
 
 ---
 
