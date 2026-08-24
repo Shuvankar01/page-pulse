@@ -325,15 +325,15 @@ React with Vite was chosen to create a fast, responsive, and maintainable fronte
 
 ### Home Page
 
-![Home](screenshots/home.png)
+![Home](docs\screenshots\home.png)
 
 ### Audit Results
 
-![Results](screenshots/audit-result.png)
+![Results](\docs\screenshots\audit-result.png)
 
 ### Recent-Audits
 
-![History](screenshots/Recent-Audits.png)
+![History](docs\screenshots\Recent-Audits.png)
 
 ---
 
